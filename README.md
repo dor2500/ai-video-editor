@@ -127,3 +127,7 @@ legacy/python-prototype/   first version (Python + pywebview, CapCut only)
 Thanks to [pyJianYingDraft / pyCapCut](https://github.com/GuanYixuan/pyJianYingDraft) for documenting the CapCut draft format. No code from them is included in the .NET app.
 
 MIT License.
+
+## תנאי שימוש ופרטיות | Terms and Privacy
+
+[תנאי שימוש | Terms of Use](TERMS.md) · [מדיניות פרטיות | Privacy Policy](PRIVACY.md)
